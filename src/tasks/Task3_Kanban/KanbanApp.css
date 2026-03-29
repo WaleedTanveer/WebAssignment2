@@ -1,0 +1,68 @@
+.kanban__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.kanban__title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+.kanban__subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.kanban__stats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.kanban__stat {
+  padding: 5px 14px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  backdrop-filter: blur(var(--blur-sm));
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+  border: 1px solid transparent;
+}
+
+.kanban__stat--todo {
+  background: var(--kanban-todo-light);
+  color: var(--kanban-todo);
+  border-color: rgba(99, 102, 241, 0.15);
+}
+
+.kanban__stat--inprogress {
+  background: var(--kanban-progress-light);
+  color: var(--kanban-progress);
+  border-color: rgba(245, 158, 11, 0.15);
+}
+
+.kanban__stat--completed {
+  background: var(--kanban-done-light);
+  color: var(--kanban-done);
+  border-color: rgba(16, 185, 129, 0.15);
+}
+
+.kanban__board {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .kanban__board {
+    flex-direction: column;
+  }
+}

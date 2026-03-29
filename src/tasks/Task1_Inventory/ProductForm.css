@@ -1,0 +1,101 @@
+.product-form {
+  background: var(--bg-glass);
+  backdrop-filter: blur(var(--blur-md));
+  -webkit-backdrop-filter: blur(var(--blur-md));
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.product-form__title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-form__title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 16px;
+  background: var(--accent-gradient);
+  border-radius: 2px;
+}
+
+.product-form__fields {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.product-form__input {
+  flex: 1;
+  min-width: 120px;
+  padding: 11px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 14px;
+  transition: all var(--transition);
+}
+
+.product-form__input::placeholder {
+  color: var(--text-muted);
+}
+
+.product-form__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-light);
+  background: var(--bg-glass-strong);
+}
+
+.product-form__input--small {
+  max-width: 120px;
+  min-width: 90px;
+}
+
+.product-form__btn {
+  padding: 11px 24px;
+  background: var(--accent-gradient);
+  color: var(--text-on-accent);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all var(--transition);
+  white-space: nowrap;
+  box-shadow: 0 2px 8px var(--accent-glow);
+  letter-spacing: 0.2px;
+}
+
+.product-form__btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px var(--accent-glow);
+}
+
+.product-form__btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .product-form__fields {
+    flex-direction: column;
+  }
+
+  .product-form__input,
+  .product-form__input--small {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .product-form__btn {
+    width: 100%;
+  }
+}

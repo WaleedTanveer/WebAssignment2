@@ -1,0 +1,112 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(var(--blur-lg));
+  -webkit-backdrop-filter: blur(var(--blur-lg));
+  border-bottom: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  gap: 16px;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__logo {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-gradient);
+  border-radius: var(--radius-sm);
+  color: white;
+  box-shadow: 0 2px 8px var(--accent-glow);
+}
+
+.navbar__tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(var(--blur-sm));
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+  padding: 4px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+}
+
+.navbar__tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: all var(--transition);
+  position: relative;
+  white-space: nowrap;
+}
+
+.navbar__tab:hover {
+  color: var(--text-primary);
+  background: var(--bg-glass);
+}
+
+.navbar__tab--active {
+  background: var(--bg-card-solid);
+  color: var(--accent);
+  box-shadow: var(--shadow-md);
+  font-weight: 600;
+}
+
+.navbar__tab-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.navbar__tab-label {
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .navbar__inner {
+    padding: 0 12px;
+    height: 56px;
+  }
+
+  .navbar__brand {
+    display: none;
+  }
+
+  .navbar__tabs {
+    padding: 3px;
+  }
+
+  .navbar__tab {
+    padding: 7px 12px;
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .navbar__tab-label {
+    display: none;
+  }
+}

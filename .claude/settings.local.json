@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(cp -r temp-scaffold/* .)",
+      "Bash(cp temp-scaffold/.gitignore .)",
+      "Bash(rm -rf temp-scaffold)",
+      "Bash(npm install:*)",
+      "Bash(rm -rf src/assets)",
+      "Bash(mkdir -p src/context src/components/Navbar src/components/ThemeToggle src/tasks/Task1_Inventory src/tasks/Task2_Discussion src/tasks/Task3_Kanban src/utils)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx vite:*)"
+    ]
+  }
+}
